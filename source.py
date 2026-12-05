@@ -3,7 +3,7 @@ from var import shows, u1, site, jujutsukaisen, demonslayer, onepiece, sakamotod
 Returns a line. Used for control panel graphics.
 """
 def lin():
-    return "-----------------------------------------------"
+    return "-----------------------------------------------------------"
 
 """
 Prints anime name, seasons, and movies in a numbered list for the anime Jujutsu Kaisen
