@@ -1,8 +1,10 @@
+# User Input Storage + Numbered List
 u1 = 0
 service_input = ""
 show_input = ""
 episode_input = ""
 
+# Streaming Site Anime Contents List
 Crunchyroll = [
     "Jujutsu Kaisen",
     "Demon Slayer: Kimetsu no Yaiba",
@@ -32,6 +34,7 @@ Amazon = [
     "Jojo's Bizarre Adventure"
 ]
 
+# Streaming Site Dictionary
 site = {
     "Crunchyroll": Crunchyroll,
     "Netflix": Netflix,
@@ -39,6 +42,7 @@ site = {
     "Amazon": Amazon
 }
 
+# Seasons/Movies/Episodes Lists
 jujutsukaisen = [
     "Season 1",
     "Season 2 - Shibuya Incident",
@@ -104,6 +108,7 @@ jojosbizarreadventure = [
     "Season 6 - Steel Ball Run"
 ]
 
+# Shows Dictionary
 shows = {
     "Jujutsu Kaisen": jujutsukaisen,
     "Demon Slayer: Kimetsu no Yaiba": demonslayer,
