@@ -114,7 +114,7 @@ def sys_check2(user_input, chose):
         return user_input
     else:
         show_input = input("\n[Previous Attempt Failed] Enter Name Of Show Of Choice: ")
-        return sys_check1(show_input, chose)
+        return sys_check2(show_input, chose)
         
 def sys_check3(user_input, show):
     show_options = shows[show]
@@ -124,10 +124,10 @@ def sys_check3(user_input, show):
         print(lin())
         return user_input
     elif show in ["One Piece","Death Note"]:
-            print(lin())
-            print(f"Now watching {show} Episode {user_input}")
-            print(lin())
-            return user_input
+        print(lin())
+        print(f"Now watching {show} Episode {user_input}")
+        print(lin())
+        return user_input
     else:
         episode_input = input("\n[Previous Attempt Failed] Enter Episode Of Show Of Choice: ")
         return sys_check3(episode_input, show)
@@ -159,3 +159,4 @@ def sys_log(anime_name):
         jojos_bizarre_adventure()
     elif anime_name == "Blue Box":
         blue_box()
+        
