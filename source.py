@@ -1,7 +1,13 @@
 from var import shows, u1, site, jujutsukaisen, demonslayer, onepiece, sakamotodays, spyxfamily, frieren, chainsawman, rezero, rampartsofice, deathnote, vinlandsaga, jojosbizarreadventure, bluebox
+"""
+Returns a line. Used for control panel graphics.
+"""
 def lin():
     return "-----------------------------------------------"
-    
+
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Jujutsu Kaisen
+"""
 def jujutsu_kaisen():
     print(lin())
     print("Jujutsu Kaisen")
@@ -9,7 +15,10 @@ def jujutsu_kaisen():
     for item in jujutsukaisen:
         u1 += 1
         print(f"{u1}. {item}")
-        
+
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Demon Slayer
+"""    
 def demon_slayer():
     print(lin())
     print("Demon Slayer: Kimetsu no Yaiba")
@@ -18,11 +27,17 @@ def demon_slayer():
         u1 += 1
         print(f"{u1}. {item}")
         
+"""
+Prints a range of numbers for episodes for the anime Demon Slayer
+""" 
 def one_piece():
     print(lin())
     print("One Piece")
     print(f"Choose Between Episode {onepiece[0]} and Episode {onepiece[1]}")
 
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Sakamoto Days
+""" 
 def sakamoto_days():
     print(lin())
     print("Sakamoto Days")
@@ -31,6 +46,9 @@ def sakamoto_days():
         u1 += 1
         print(f"{u1}. {item}")
 
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Spy X Family
+""" 
 def spy_x_family():
     print(lin())
     print("Spy X Family")
@@ -39,6 +57,9 @@ def spy_x_family():
         u1 += 1
         print(f"{u1}. {item}")
         
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Frieren
+""" 
 def FRIEREN():
     print(lin())
     print("Frieren: Beyond Journey's End")
@@ -46,7 +67,10 @@ def FRIEREN():
     for item in frieren:
         u1 += 1
         print(f"{u1}. {item}")
-        
+      
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Chainsaw Man
+"""   
 def chainsaw_man():
     print(lin())
     print("Chainsaw Man")
@@ -54,7 +78,10 @@ def chainsaw_man():
     for item in chainsawman:
         u1 += 1
         print(f"{u1}. {item}")
-        
+
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Re:Zero
+""" 
 def ReZero():
     print(lin())
     print("Re:Zero")
@@ -63,6 +90,9 @@ def ReZero():
         u1 += 1
         print(f"{u1}. {item}")
         
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Ramparts of Ice
+""" 
 def ramparts_of_ice():
     print(lin())
     print("Ramparts of Ice")
@@ -71,11 +101,17 @@ def ramparts_of_ice():
         u1 += 1
         print(f"{u1}. {item}")
         
+"""
+Prints anime name and episode range for the anime Death Note
+""" 
 def death_note():
     print(lin())
     print("Death Note")
     print(f"Choose Between Episode {deathnote[0]} and Episode {deathnote[1]}")
 
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Vinland Saga
+""" 
 def vinland_saga():
     print(lin())
     print("Vinland Saga")
@@ -84,6 +120,9 @@ def vinland_saga():
         u1 += 1
         print(f"{u1}. {item}")
         
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Jojo's Bizarre Adventure
+""" 
 def jojos_bizarre_adventure():
     print(lin())
     print("Jojo's Bizarre Adventure")
@@ -91,7 +130,10 @@ def jojos_bizarre_adventure():
     for item in jojosbizarreadventure:
         u1 += 1
         print(f"{u1}. {item}")
-        
+
+"""
+Prints anime name, seasons, and movies in a numbered list for the anime Blue Box
+"""  
 def blue_box():
     print(lin())
     print("Blue Box")
@@ -100,6 +142,9 @@ def blue_box():
         u1 += 1
         print(f"{u1}. {item}")
         
+"""
+Takes in the parameter of a user input string. If the user input string is a valid anime streaming site present in the list. If it is, then the animes present in the streaming site will get printed as a numbered list. If the string is not valid, then a recursion will occur and the program will ask the user to type another allowable string. 
+"""
 def sys_check1(user_input):
     if user_input in site:
         chosen_list = site[user_input]
@@ -108,6 +153,9 @@ def sys_check1(user_input):
         service_input = input("\n[Previous Attempt Failed] Enter Name Of Streaming Service Of Choice: ")
         return sys_check1(service_input)
         
+"""
+Takes in the parameters of a user input string and the streaming service choice. If the input string is a valid anime inside of the streaming service, then the anime's episodes/seasons/movies will get printed as a number list. If the string is not valid, then a recursion will occur and the program will ask the user to type another allowable string.
+"""
 def sys_check2(user_input, chose):
     if user_input in chose:
         sys_log(user_input)
@@ -116,6 +164,9 @@ def sys_check2(user_input, chose):
         show_input = input("\n[Previous Attempt Failed] Enter Name Of Show Of Choice: ")
         return sys_check2(show_input, chose)
         
+"""
+Takes in the parameters of a user input string and the show choice. If the input string is a valid episode/season/movie inside of the selected anime show, then a confirmation text will be displayed showing the anime, and the episode/season/movie being "displayed." If the string is not valid, then a recursion will occur and the program will ask the user to type an allowable string.
+"""
 def sys_check3(user_input, show):
     show_options = shows[show]
     if user_input in show_options:
@@ -132,6 +183,9 @@ def sys_check3(user_input, show):
         episode_input = input("\n[Previous Attempt Failed] Enter Episode Of Show Of Choice: ")
         return sys_check3(episode_input, show)
     
+"""
+Takes in the parameters of the anime name. The function checks the specific anime ame and prints the corresponding function for such.
+"""
 def sys_log(anime_name):
     if anime_name == "Jujutsu Kaisen":
         jujutsu_kaisen()
@@ -158,5 +212,4 @@ def sys_log(anime_name):
     elif anime_name == "Jojo's Bizarre Adventure":
         jojos_bizarre_adventure()
     elif anime_name == "Blue Box":
-        blue_box()
-        
+        blue_box()        
